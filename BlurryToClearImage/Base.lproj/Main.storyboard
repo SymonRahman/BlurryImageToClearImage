@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="25408" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Dip-7Y-mu2">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="25407"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller1-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController1" customModule="BlurryToClearImage" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="G9i-0S-1gB">
+                                <rect key="frame" x="46.666666666666657" y="59" width="300" height="300"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="300" id="4Iu-nw-iPN"/>
+                                    <constraint firstAttribute="width" secondItem="G9i-0S-1gB" secondAttribute="height" id="KQb-7S-0yv"/>
+                                </constraints>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="IXH-ck-5p3">
+                                <rect key="frame" x="46.666666666666657" y="359" width="300" height="300"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="IXH-ck-5p3" secondAttribute="height" id="H9h-O6-s0K"/>
+                                    <constraint firstAttribute="width" constant="300" id="k8b-M0-uiI"/>
+                                </constraints>
+                            </imageView>
+                            <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="sMo-Jq-QUh">
+                                <rect key="frame" x="46.666666666666657" y="659" width="300" height="44"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="xTh-si-UXd">
+                                        <rect key="frame" x="0.0" y="0.0" width="150" height="44"/>
+                                        <color key="backgroundColor" red="0.91764705879999997" green="0.40000000000000002" blue="0.43921568630000002" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Enhance Image 1">
+                                            <fontDescription key="titleFontDescription" type="system" pointSize="21"/>
+                                            <color key="baseForegroundColor" systemColor="viewFlipsideBackgroundColor"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="enhanceImage1ButtonAction:" destination="BYZ-38-t0r" eventType="touchUpInside" id="dTJ-SL-1f1"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="vu8-uX-G9F">
+                                        <rect key="frame" x="150" y="0.0" width="150" height="44"/>
+                                        <color key="backgroundColor" red="0.91764705879999997" green="0.40000000000000002" blue="0.43921568630000002" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Enhance Image 2">
+                                            <fontDescription key="titleFontDescription" type="system" pointSize="21"/>
+                                            <color key="baseForegroundColor" systemColor="viewFlipsideBackgroundColor"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="enhanceImage2ButtonAction:" destination="BYZ-38-t0r" eventType="touchUpInside" id="C2E-Go-Mf8"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="300" id="kzX-Vx-830"/>
+                                    <constraint firstAttribute="height" constant="44" id="x2M-sT-Sma"/>
+                                </constraints>
+                            </stackView>
+                            <stackView opaque="NO" contentMode="scaleToFill" spacing="15" translatesAutoresizingMaskIntoConstraints="NO" id="SDB-R9-PMA">
+                                <rect key="frame" x="102.33333333333333" y="782.33333333333337" width="188.33333333333337" height="35.666666666666629"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Ltz-eY-0Zh" userLabel="Camera">
+                                        <rect key="frame" x="0.0" y="0.0" width="86.666666666666671" height="35.666666666666664"/>
+                                        <color key="backgroundColor" red="0.46274509800000002" green="0.81176470590000005" blue="0.90588235289999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Camera">
+                                            <fontDescription key="titleFontDescription" type="system" pointSize="18"/>
+                                            <color key="baseForegroundColor" systemColor="labelColor"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="didTapTakePhoto:" destination="BYZ-38-t0r" eventType="touchUpInside" id="71y-IP-czx"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Lwh-uX-HSi">
+                                        <rect key="frame" x="101.66666666666666" y="0.0" width="86.666666666666657" height="35.666666666666664"/>
+                                        <color key="backgroundColor" red="1" green="0.62352941179999999" blue="0.019607843140000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Photos">
+                                            <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="18"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="photosButtonAction:" destination="BYZ-38-t0r" eventType="touchUpInside" id="kGP-kf-WGa"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="G9i-0S-1gB" firstAttribute="centerX" secondItem="6Tk-OE-BBY" secondAttribute="centerX" id="7MT-oy-gl4"/>
+                            <constraint firstItem="IXH-ck-5p3" firstAttribute="centerX" secondItem="6Tk-OE-BBY" secondAttribute="centerX" id="CNf-TB-lDQ"/>
+                            <constraint firstItem="sMo-Jq-QUh" firstAttribute="centerX" secondItem="6Tk-OE-BBY" secondAttribute="centerX" id="G4D-Wu-wLe"/>
+                            <constraint firstItem="SDB-R9-PMA" firstAttribute="centerX" secondItem="6Tk-OE-BBY" secondAttribute="centerX" id="KuQ-ht-AiR"/>
+                            <constraint firstItem="sMo-Jq-QUh" firstAttribute="top" secondItem="IXH-ck-5p3" secondAttribute="bottom" id="VDI-Ix-VIB"/>
+                            <constraint firstItem="G9i-0S-1gB" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="dXO-nC-dnf"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="SDB-R9-PMA" secondAttribute="bottom" id="l3N-H3-cJu"/>
+                            <constraint firstItem="IXH-ck-5p3" firstAttribute="top" secondItem="G9i-0S-1gB" secondAttribute="bottom" id="mXU-i2-TpO"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="blurImageView" destination="G9i-0S-1gB" id="fIx-6R-xOP"/>
+                        <outlet property="enhanceImageView" destination="IXH-ck-5p3" id="3RF-Mg-STs"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-40" y="131"/>
+        </scene>
+        <!--View Controller2-->
+        <scene sceneID="nIt-Kb-cxD">
+            <objects>
+                <viewController id="b0N-Xg-AOY" customClass="ViewController2" customModule="BlurryToClearImage" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="pHO-h1-cHn">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="fUh-ZH-cEV" userLabel="Blur Image View">
+                                <rect key="frame" x="46.666666666666657" y="59" width="300" height="300"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="300" id="BOp-bj-HOW"/>
+                                    <constraint firstAttribute="width" secondItem="fUh-ZH-cEV" secondAttribute="height" id="O26-Bv-rEX"/>
+                                </constraints>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="4xj-vV-GlM" userLabel="Enhance Image View">
+                                <rect key="frame" x="46.666666666666657" y="359" width="300" height="300"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="4xj-vV-GlM" secondAttribute="height" id="eQ9-gX-SQG"/>
+                                    <constraint firstAttribute="width" constant="300" id="uUN-HF-5Le"/>
+                                </constraints>
+                            </imageView>
+                            <slider opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" minValue="0.0" maxValue="2" translatesAutoresizingMaskIntoConstraints="NO" id="gZe-wE-vLl" userLabel="Sharpness Slider">
+                                <rect key="frame" x="46.666666666666657" y="674" width="300" height="34"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="300" id="67H-nD-Yx5"/>
+                                </constraints>
+                                <connections>
+                                    <action selector="sliderValueChanged:" destination="b0N-Xg-AOY" eventType="valueChanged" id="1ff-hM-ADd"/>
+                                </connections>
+                            </slider>
+                            <stackView opaque="NO" contentMode="scaleToFill" alignment="top" spacing="15" translatesAutoresizingMaskIntoConstraints="NO" id="iHJ-hi-x3M">
+                                <rect key="frame" x="105.66666666666667" y="724" width="181.66666666666663" height="34.333333333333371"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="KTG-gL-mgG">
+                                        <rect key="frame" x="0.0" y="0.0" width="83.333333333333329" height="34.333333333333336"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Camera"/>
+                                        <connections>
+                                            <action selector="cameraButtonAction:" destination="b0N-Xg-AOY" eventType="touchUpInside" id="b6N-Dm-eA2"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="rmG-qu-9cm">
+                                        <rect key="frame" x="98.333333333333343" y="0.0" width="83.333333333333343" height="34.333333333333336"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Photos"/>
+                                        <connections>
+                                            <action selector="photosButtonAction:" destination="b0N-Xg-AOY" eventType="touchUpInside" id="0Ia-Bj-BVz"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Ybm-Ry-w3J"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="iHJ-hi-x3M" firstAttribute="centerX" secondItem="Ybm-Ry-w3J" secondAttribute="centerX" id="0zc-TH-pax"/>
+                            <constraint firstItem="gZe-wE-vLl" firstAttribute="top" secondItem="4xj-vV-GlM" secondAttribute="bottom" constant="15" id="I07-oD-tTc"/>
+                            <constraint firstItem="4xj-vV-GlM" firstAttribute="centerX" secondItem="Ybm-Ry-w3J" secondAttribute="centerX" id="Iq8-my-gNo"/>
+                            <constraint firstItem="fUh-ZH-cEV" firstAttribute="top" secondItem="Ybm-Ry-w3J" secondAttribute="top" id="OGT-l3-6Dy"/>
+                            <constraint firstItem="gZe-wE-vLl" firstAttribute="centerX" secondItem="Ybm-Ry-w3J" secondAttribute="centerX" id="cFX-ew-L41"/>
+                            <constraint firstItem="fUh-ZH-cEV" firstAttribute="centerX" secondItem="Ybm-Ry-w3J" secondAttribute="centerX" id="i6l-An-dQH"/>
+                            <constraint firstItem="4xj-vV-GlM" firstAttribute="top" secondItem="fUh-ZH-cEV" secondAttribute="bottom" id="mK7-hg-fSj"/>
+                            <constraint firstItem="iHJ-hi-x3M" firstAttribute="top" secondItem="gZe-wE-vLl" secondAttribute="top" constant="50" id="zs9-JZ-oQ9"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="blurImageView" destination="fUh-ZH-cEV" id="diM-sm-Zsv"/>
+                        <outlet property="enhanceImageView" destination="4xj-vV-GlM" id="0cD-Mf-hFo"/>
+                        <outlet property="sharpnessSlider" destination="gZe-wE-vLl" id="uTl-f6-X7w"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="byM-zj-2RX" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="813" y="131"/>
+        </scene>
+        <!--View Controller3-->
+        <scene sceneID="yT7-zx-z9A">
+            <objects>
+                <viewController id="Dip-7Y-mu2" customClass="ViewController3" customModule="BlurryToClearImage" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Xck-h8-aYf">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="GR7-qV-9Eb">
+                                <rect key="frame" x="46.666666666666657" y="59" width="300" height="300"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="300" id="AH6-QW-Jpg"/>
+                                    <constraint firstAttribute="width" secondItem="GR7-qV-9Eb" secondAttribute="height" id="Azd-HS-jTj"/>
+                                </constraints>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="LaO-aw-Z6R">
+                                <rect key="frame" x="46.666666666666657" y="359" width="300" height="300"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="300" id="UhA-1e-hto"/>
+                                    <constraint firstAttribute="width" secondItem="LaO-aw-Z6R" secondAttribute="height" id="Yqf-dk-lGj"/>
+                                </constraints>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Mqo-cz-8nt">
+                                <rect key="frame" x="126.33333333333333" y="664" width="140.66666666666669" height="34.333333333333371"/>
+                                <color key="backgroundColor" red="0.46274509800000002" green="0.81176470590000005" blue="0.90588235289999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Enhance Image">
+                                    <color key="baseForegroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="enhanceImageButtonAction:" destination="Dip-7Y-mu2" eventType="touchUpInside" id="9A5-ZO-W29"/>
+                                </connections>
+                            </button>
+                            <activityIndicatorView hidden="YES" opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" hidesWhenStopped="YES" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="JUC-jx-tAg">
+                                <rect key="frame" x="178" y="490.66666666666669" width="37" height="37.000000000000057"/>
+                                <color key="color" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </activityIndicatorView>
+                            <stackView opaque="NO" contentMode="scaleToFill" spacing="15" translatesAutoresizingMaskIntoConstraints="NO" id="971-1T-IWM">
+                                <rect key="frame" x="46.666666666666657" y="703.33333333333337" width="300" height="44"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="kMw-sb-rJA">
+                                        <rect key="frame" x="0.0" y="0.0" width="142.33333333333334" height="44"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Camera"/>
+                                        <connections>
+                                            <action selector="cameraButtonAction:" destination="Dip-7Y-mu2" eventType="touchUpInside" id="iUl-fw-WIn"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Ea1-yJ-vRH">
+                                        <rect key="frame" x="157.33333333333337" y="0.0" width="142.66666666666663" height="44"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Photo"/>
+                                        <connections>
+                                            <action selector="photosButtonAction:" destination="Dip-7Y-mu2" eventType="touchUpInside" id="xs6-3J-q2L"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="44" id="9ML-oz-xWI"/>
+                                    <constraint firstAttribute="width" constant="300" id="N2L-yo-a0a"/>
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="YY4-am-fhu"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="971-1T-IWM" firstAttribute="top" secondItem="Mqo-cz-8nt" secondAttribute="bottom" constant="5" id="0MW-HS-RtT"/>
+                            <constraint firstItem="Mqo-cz-8nt" firstAttribute="centerX" secondItem="YY4-am-fhu" secondAttribute="centerX" id="9P9-J3-h7j"/>
+                            <constraint firstItem="GR7-qV-9Eb" firstAttribute="top" secondItem="YY4-am-fhu" secondAttribute="top" id="Doo-X6-qjO"/>
+                            <constraint firstItem="GR7-qV-9Eb" firstAttribute="centerX" secondItem="YY4-am-fhu" secondAttribute="centerX" id="Nhh-0h-DkJ"/>
+                            <constraint firstItem="JUC-jx-tAg" firstAttribute="centerY" secondItem="LaO-aw-Z6R" secondAttribute="centerY" id="UdW-G2-KTT"/>
+                            <constraint firstItem="971-1T-IWM" firstAttribute="centerX" secondItem="YY4-am-fhu" secondAttribute="centerX" id="aIV-hH-tb3"/>
+                            <constraint firstItem="Mqo-cz-8nt" firstAttribute="top" secondItem="LaO-aw-Z6R" secondAttribute="bottom" constant="5" id="nln-nx-QaZ"/>
+                            <constraint firstItem="LaO-aw-Z6R" firstAttribute="centerX" secondItem="YY4-am-fhu" secondAttribute="centerX" id="uVG-eS-LIs"/>
+                            <constraint firstItem="JUC-jx-tAg" firstAttribute="centerX" secondItem="LaO-aw-Z6R" secondAttribute="centerX" id="wRd-G1-xwC"/>
+                            <constraint firstItem="LaO-aw-Z6R" firstAttribute="top" secondItem="GR7-qV-9Eb" secondAttribute="bottom" id="zQd-3N-UCK"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="activityIndicator" destination="JUC-jx-tAg" id="oSc-TI-qVi"/>
+                        <outlet property="blurImageView" destination="GR7-qV-9Eb" id="0IE-fq-dFo"/>
+                        <outlet property="enhanceImageView" destination="LaO-aw-Z6R" id="0mR-tI-cAY"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Q38-fO-Tqb" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1559.5419847328244" y="130.98591549295776"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="viewFlipsideBackgroundColor">
+            <color red="0.12156862745098039" green="0.12941176470588237" blue="0.14117647058823529" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
